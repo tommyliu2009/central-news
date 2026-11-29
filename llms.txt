@@ -4,11 +4,14 @@
 
 - 網址：https://web12.subsidyking.tw/
 - 主題：中部縣市政策與地方新聞
-- 更新：2026-11-29（每日自動更新）
+- 更新：2026-11-30（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-29 南投商圈聯合成果展車埕登場 11個商圈榮獲表揚：https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169688
+- 2026-11-29 公告115年期本縣縣有耕地佃租實物折徵代金標準暨開徵期間：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au150000&cid=178&id=169687
+- 2026-11-29 竹山區定點臨時托育據點揭牌 縣府打造友善育兒環境：https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169686
 - 2026-11-28 【龍井山頂分館】11/28「台語童話時光-我種出了一個好朋友」：https://www.taichung.gov.tw/3404236/post
 - 2026-11-28 從獨角戲演到全台破萬場！盧市長表揚「陸爸爸說演故事劇場」深耕交安教育：https://www.traffic.taichung.gov.tw/news/index-1.asp?Parser=9,4,20,,,,21976
 - 2026-11-28 南投縣五合一地方選舉暨公投 許縣長排隊投票 感謝選務人員並呼籲選民踴躍投票：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au240000&cid=75&id=169684
@@ -31,9 +34,6 @@
 - 2026-11-28 第八救災救護大隊四平分隊- RIT 快速救援小組：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33445
 - 2026-11-28 第八救災救護大隊北屯分隊-救護訓練- 異物哽塞：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33444
 - 2026-11-28 第八救災救護大隊北屯分隊- 婦宣定訓：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33443
-- 2026-11-28 第八救災救護大隊水湳分隊 -防災宣導- 小小消防營：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33442
-- 2026-11-28 第八救災救護大隊水湳分隊-救護訓練-頭部創傷（剷式擔架）、 穿刺傷及政令宣導：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33441
-- 2026-11-27 一起野餐 一起笑！2026台中市民野餐日后里場草地開趴：https://www.taichung.gov.tw/3422277/post
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
