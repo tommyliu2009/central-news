@@ -4,36 +4,36 @@
 
 - 網址：https://web12.subsidyking.tw/
 - 主題：中部縣市政策與地方新聞
-- 更新：2026-11-30（每日自動更新）
+- 更新：2026-12-01（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-11-29 南投商圈聯合成果展車埕登場 11個商圈榮獲表揚：https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169688
-- 2026-11-29 公告115年期本縣縣有耕地佃租實物折徵代金標準暨開徵期間：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au150000&cid=178&id=169687
-- 2026-11-29 竹山區定點臨時托育據點揭牌 縣府打造友善育兒環境：https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169686
-- 2026-11-28 【龍井山頂分館】11/28「台語童話時光-我種出了一個好朋友」：https://www.taichung.gov.tw/3404236/post
-- 2026-11-28 從獨角戲演到全台破萬場！盧市長表揚「陸爸爸說演故事劇場」深耕交安教育：https://www.traffic.taichung.gov.tw/news/index-1.asp?Parser=9,4,20,,,,21976
-- 2026-11-28 南投縣五合一地方選舉暨公投 許縣長排隊投票 感謝選務人員並呼籲選民踴躍投票：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au240000&cid=75&id=169684
-- 2026-11-28 【宣導】內政部戶政司為配合原住民族委員會宣導「反詐騙國民年金原住民給付宣導單」，請多留意潛藏詐騙行為：https://siluohousehold.yunlin.gov.tw/News_Content.aspx?n=18363&sms=19658&s=614645
-- 2026-11-28 「台中市民野餐日」12/6北屯南興公園登場 寫生米奇樹、遊戲闖關寓教於樂：https://www.taichung.gov.tw/3422335/post
-- 2026-11-28 挺消防！獅子會集資贈警備車 充實外埔分隊救災量能：https://www.taichung.gov.tw/3422296/post
-- 2026-11-28 高美濕地公廁力拚春節啟用 打造女性及全齡友善空間、完善休憩體驗：https://www.taichung.gov.tw/3422298/post
-- 2026-11-28 台中運用科學儀器追查空污來源 24小時監測守護校園空氣品質：https://www.taichung.gov.tw/3422329/post
-- 2026-11-28 深化人權意識！中市府連8年推動多元人權教育 落實市政服務：https://www.taichung.gov.tw/3422303/post
-- 2026-11-28 第一救災救護大隊葫蘆墩高救隊-體技能訓練- 無線電操作訓練：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33457
-- 2026-11-28 第一救災救護大隊頭家厝分隊-搶救演練- 集合住宅搶救演練：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33456
-- 2026-11-28 第一救災救護大隊大雅分隊-防火宣導- 熊幸福居家長照宣導：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33454
-- 2026-11-28 第一救災救護大隊神岡分隊-火搶訓練-火災搶救訓練(水帶部署、滅火行動)：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33455
-- 2026-11-28 第一救災救護大隊豐南分隊-體技能訓練- 氣動頂舉袋及快速支撐器：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33452
-- 2026-11-28 第一救災救護大隊豐原分隊-救護宣導- 翁社里活動中心宣導：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33451
-- 2026-11-28 第八救災救護大隊東山分隊- 技能訓練- Hilift 頂舉器：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33447
-- 2026-11-28 第八救災救護大隊東山分隊- 火搶訓練- 生存訓練：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33448
-- 2026-11-28 第八救災救護大隊文昌分隊- 轄區搶救演練：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33449
-- 2026-11-28 第八救災救護大隊四平分隊-火搶訓練-空氣呼吸器:組裝穿戴、直線穿越、SCBA 消耗測試：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33446
-- 2026-11-28 第八救災救護大隊四平分隊- RIT 快速救援小組：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33445
-- 2026-11-28 第八救災救護大隊北屯分隊-救護訓練- 異物哽塞：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33444
-- 2026-11-28 第八救災救護大隊北屯分隊- 婦宣定訓：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33443
+- 2026-12-01 工商發展處-苗栗學童運用AI共創「永續超人任務包」讓減碳創意走進家庭：https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=1028&sms=9766&s=1021221
+- 2026-12-01 打造會呼吸的健康家園！苗縣府解析《建築技術規則》綠建築規範與適用範圍：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021046
+- 2026-12-01 南投縣政府Nantou County Government：https://www.nantou.gov.tw/big5/calendar.php?year=2026&month=12
+- 2026-12-01 115年12月4日（星期五）勞工免費法律諮詢服務：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021318
+- 2026-12-01 勇敢同行、探索無限 苗栗縣115學年度幼童軍、幼女童軍探索教育營：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021215
+- 2026-12-01 中央地方齊心挺幼教！苗栗縣積極落實公幼教保員行政工作獎金，縣府再加碼專屬行政績優獎勵金：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021299
+- 2026-12-01 「共陶一桌」首度登場 串聯苗栗陶藝與企業資源：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021202
+- 2026-12-01 苗栗學童運用AI共創「永續超人任務包」讓減碳創意走進家庭：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021221
+- 2026-12-01 女子離家未歸 通霄警積極協尋平安尋獲：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021219
+- 2026-12-01 苗栗縣政府推動山羊產業發展 攜手養殖農戶打造「苗栗領頭羊」品牌：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021513
+- 2026-12-01 115年12月11日（星期五）勞工免費法律諮詢服務：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021320
+- 2026-12-01 銅鑼國小光電球場落成啟用 結合綠能與運動打造校園新亮點：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1017430
+- 2026-12-01 濫坑社區活動中心二樓動土增建 縣長允諾全力資助內部設施設備：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1017429
+- 2026-12-01 解鎖未來競爭力！ 苗栗縣立圖書館推出「AI工具與數位實務解密」主題書展：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&sms=9462&s=1021377
+- 2026-12-01 銅鑼鄉朝陽社區活動中心落成啟用 縣府將設置關懷據點服務地方長輩：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1018250
+- 2026-12-01 苗栗教育再創佳績！蓬萊國小勇奪115年度教育部教學卓越獎銀質獎：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1018252
+- 2026-12-01 縣長鍾東錦伉儷前往蟠桃國小投票 鼓勵鄉親踴躍投票選賢與能：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021216
+- 2026-12-01 建築物昇降設備安全檢查及機械停車設備安全檢查結果抽驗作業：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au160000&cid=388&id=169708
+- 2026-12-01 南庄歷史建築重現風華飄書香 見證百年林業及樟腦業興衰史：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1018867
+- 2026-11-30 申報輔導伴安心，智慧螢幕「價」親民—實價登錄專人協助與地價資訊智慧大螢幕加值服務：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au150000&cid=178&id=169699
+- 2026-11-30 南投智慧地政IG660再獲肯定！勇奪地方政府數位轉型典範唯一優等獎：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au150000&cid=178&id=169711
+- 2026-11-30 行政處發包科-竹南鎮射流溝水環境改善工程-水質改善第一次變更設計：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1094&s=1020970
+- 2026-11-30 苗栗縣11512行動式老人文康休閒巡迴服務行程表：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021620
+- 2026-11-30 苗栗縣政府辦理115年度苗栗縣建築物昇降設備及機械停車設備安全宣導說明會：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021573
+- 2026-11-30 第三救災救護大隊仁化分隊-水域救生訓練- 船外機操作及保養：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33465
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
