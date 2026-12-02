@@ -4,36 +4,36 @@
 
 - 網址：https://web12.subsidyking.tw/
 - 主題：中部縣市政策與地方新聞
-- 更新：2026-12-02（每日自動更新）
+- 更新：2026-12-03（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-12-01 工商發展處-苗栗學童運用AI共創「永續超人任務包」讓減碳創意走進家庭：https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=1028&sms=9766&s=1021221
-- 2026-12-01 打造會呼吸的健康家園！苗縣府解析《建築技術規則》綠建築規範與適用範圍：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021046
-- 2026-12-01 南投縣政府Nantou County Government：https://www.nantou.gov.tw/big5/calendar.php?year=2026&month=12
-- 2026-12-01 115年12月4日（星期五）勞工免費法律諮詢服務：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021318
-- 2026-12-01 勇敢同行、探索無限 苗栗縣115學年度幼童軍、幼女童軍探索教育營：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021215
-- 2026-12-01 中央地方齊心挺幼教！苗栗縣積極落實公幼教保員行政工作獎金，縣府再加碼專屬行政績優獎勵金：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021299
-- 2026-12-01 「共陶一桌」首度登場 串聯苗栗陶藝與企業資源：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021202
-- 2026-12-01 苗栗學童運用AI共創「永續超人任務包」讓減碳創意走進家庭：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021221
-- 2026-12-01 女子離家未歸 通霄警積極協尋平安尋獲：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021219
-- 2026-12-01 苗栗縣政府推動山羊產業發展 攜手養殖農戶打造「苗栗領頭羊」品牌：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021513
-- 2026-12-01 115年12月11日（星期五）勞工免費法律諮詢服務：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021320
-- 2026-12-01 銅鑼國小光電球場落成啟用 結合綠能與運動打造校園新亮點：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1017430
-- 2026-12-01 濫坑社區活動中心二樓動土增建 縣長允諾全力資助內部設施設備：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1017429
-- 2026-12-01 解鎖未來競爭力！ 苗栗縣立圖書館推出「AI工具與數位實務解密」主題書展：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&sms=9462&s=1021377
-- 2026-12-01 銅鑼鄉朝陽社區活動中心落成啟用 縣府將設置關懷據點服務地方長輩：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1018250
-- 2026-12-01 苗栗教育再創佳績！蓬萊國小勇奪115年度教育部教學卓越獎銀質獎：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1018252
-- 2026-12-01 縣長鍾東錦伉儷前往蟠桃國小投票 鼓勵鄉親踴躍投票選賢與能：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1021216
-- 2026-12-01 建築物昇降設備安全檢查及機械停車設備安全檢查結果抽驗作業：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au160000&cid=388&id=169708
-- 2026-12-01 南庄歷史建築重現風華飄書香 見證百年林業及樟腦業興衰史：https://www.miaoli.gov.tw/News_Content2.aspx?n=275&sms=9459&s=1018867
-- 2026-12-01 7大工會近500人齊聚！盧市長面對面傾聽勞工心聲、感謝一路相挺：https://cleaner.epb.taichung.gov.tw/newsmain.aspx?n_id=26690
-- 2026-12-01 第六救災救護大隊協和分隊-火搶訓練：安全評估、 火場人員搬運：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33511
-- 2026-12-01 第六救災救護大隊協和分隊-SCBA 空氣呼吸器緊急處置及故障排除：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33510
-- 2026-12-01 第六救災救護大隊春社分隊火搶訓練-項目入室管制APP 訓練：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33508
-- 2026-12-01 第六救災救護大隊春社分隊救護訓練-項目OHCA 訓練：https://www.fire.taichung.gov.tw/news/index-1.asp?Parser=9,8,39,,,,33509
-- 2026-12-01 台泰情誼再深化！中市經發局出席泰王國慶酒會 感謝代表文那隆促成多項交流、讓世界走進台中：https://www.taichung.gov.tw/3424007/post
+- 2026-12-03 再添鹿港親子放電新亮點！ 鹿港鎮生態公園兒童遊戲場啟用：https://tourism.chcg.gov.tw/NewsContent.aspx?id=5445&chk=603fe20e-67ee-4ef8-af8c-8641a0d41b7b&l=TW
+- 2026-12-03 「2027南投燈會」燈區展場保全勞務採購：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au160000&cid=388&id=169743
+- 2026-12-02 南投縣馬力觀文化健康站轉換執行單位公告：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au350000&cid=3602&id=169754
+- 2026-12-02 南投縣馬烈霸文化健康站轉換執行單位公告：https://www.nantou.gov.tw/big5/bureau/news_content.php?dptid=376480000au350000&cid=3602&id=169753
+- 2026-12-02 中臺灣暨女性縣市長聯盟累積八年合作成果 彰化攜手跨域共好：https://www.chcg.gov.tw/DTO/planning/03bulletin/bulletin02_con.aspx?bull_id=442429
+- 2026-12-02 行政處發包科-苗栗縣西湖國中運動場地整建工程採購案：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1093&s=1013630
+- 2026-12-02 愛逛街抽中歐洲行！台中購物節比利時機票得主出爐 駐台大使馬徹處長帶路從比利時玩到巴黎：https://www.taichung.gov.tw/3424645/post
+- 2026-12-02 行政處發包科-苗栗縣苑裡鎮衛生所重建衛生社福聯合大樓：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1093&s=1009825
+- 2026-12-02 行政處發包科-銅鑼鄉法龍大橋橋梁改善工程：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1093&s=1013837
+- 2026-12-02 「苗栗縣立照南國民中學文中七分校新建教學大樓工程」：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1095&s=1014592
+- 2026-12-02 行政處發包科-頭份市苗5-1線4k+500段道路復建工程：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1093&s=1012557
+- 2026-12-02 行政處發包科-苗栗1-綠光海風自行車道串連環島2號線改善工程：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1093&s=1012365
+- 2026-12-02 行政處發包科-苗栗縣政府交通工務處116年度路燈維修工程（開口契約）：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1093&s=1016151
+- 2026-12-02 11縣市首長與代表齊聚！盧市長搭建兩大治理平台 展現8年跨域合作成果：https://www.taichung.gov.tw/3424629/post
+- 2026-12-02 行政處發包科-2027台灣燈會-租賃貨櫃式流動廁所採購案：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1095&s=1011340
+- 2026-12-02 行政處發包科- 116年苗栗縣政府衛生局暨所屬衛生所委託檢驗開口契約服務招標案採購案：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1092&s=1012347
+- 2026-12-02 行政處-建功國小130周年校慶縣長鼓勵孩子養成閱讀運動習慣：https://www.miaoli.gov.tw/general_affairs/News_Content.aspx?n=851&s=1017851
+- 2026-12-02 「中臺灣苗栗特色觀光遊程新加坡旅遊業踩線行程」委託專業服務案：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1094&s=1014512
+- 2026-12-02 行政處發包科-苗栗縣福基國小115年度國民中小學校舍油漆粉刷工程採購案：https://www.miaoli.gov.tw/bidding/News_Content.aspx?n=1094&s=1014293
+- 2026-12-02 苗縣府舉辦「公共建築物無障礙設施法令說明宣導會」 專家解析實務案例 攜手建構無障礙友善環境：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1022267
+- 2026-12-02 縣長鍾東錦出席中台灣區域治理平台成果記者會 邀請各縣市長明年到苗栗欣賞2027台灣燈會：https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1022709
+- 2026-12-02 工程界奧斯卡傳捷報！中市建設局6案獲金質獎 創歷年最佳紀錄：https://www.taichung.gov.tw/3424611/post
+- 2026-12-02 中央雙獎肯定！台中轉運中心勇奪公共工程金質獎優等 交通建設再添榮耀：https://www.taichung.gov.tw/3424597/post
+- 2026-12-02 古林睿煬、陳念琴合體！116年全國原民運主視覺12/4台中揭曉 邀全民體驗擲矛、抽簽名好禮：https://cleaner.epb.taichung.gov.tw/newsmain.aspx?n_id=26701
+- 2026-12-02 工商發展處-2027台灣燈會在苗栗渢妙二號打造「風之領航」，邀民眾轉動船舵體驗離岸風電：https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=1028&sms=9766&s=1022425
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
